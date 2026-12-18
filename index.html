@@ -215,6 +215,8 @@
 
         .action-buttons button{
             width:100%;
+            flex:none;
+            height:50px;
         }
     }
 
@@ -475,7 +477,7 @@
     if (isLoading && selectedType === 'payment') {
       paymentButton.textContent = 'Checking...';
     } else {
-      paymentButton.textContent = 'View Payment';
+      paymentButton.textContent = 'View Payment Receipt';
     }
 
     if (isLoading && selectedType === 'presenter') {
@@ -583,6 +585,8 @@
 
         window.location.href =
           `payment.html?id=${encodeURIComponent(manuscriptId)}`;
+
+        return;
       }
 
       if (documentType === 'presenter') {
