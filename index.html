@@ -51,17 +51,12 @@
       margin-bottom: 28px;
     }
 
-    .brand-mark {
-      width: 54px;
+    .brand-logo {
+      width: auto;
       height: 54px;
-      display: grid;
-      place-items: center;
-      border-radius: 16px;
-      color: #fff;
-      font-size: 15px;
-      font-weight: 800;
-      letter-spacing: 0.5px;
-      background: linear-gradient(135deg, var(--primary), var(--secondary));
+      max-width: 90px;
+      flex-shrink: 0;
+      object-fit: contain;
     }
 
     .brand-name {
@@ -272,7 +267,7 @@
 <body>
   <main class="card">
     <div class="brand">
-      <div class="brand-mark">ICVEE</div>
+      <img class="brand-logo" src="logo%20icvee.png" alt="ICVEE logo">
       <p class="brand-name">2026 Ninth International Conference on Vocational Education and Electrical Engineering</p>
     </div>
 
